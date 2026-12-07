@@ -3,7 +3,7 @@ module github.com/containeroo/heartbeats
 go 1.27.0
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/containeroo/httpgrace v0.2.1
 	github.com/containeroo/httpprefix v0.2.0
 	github.com/containeroo/notifykit v0.14.1
