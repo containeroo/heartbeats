@@ -1,5 +1,9 @@
 # Heartbeats
 
+> [!WARNING]
+> Heartbeats is deprecated and no longer maintained.
+> Use its successor, [Echo](https://github.com/containeroo/echo), instead.
+
 ![heartbeats.png](./web/public/apple-touch-icon.png)
 
 [![Go Report Card](https://goreportcard.com/badge/github.com/containeroo/heartbeats?style=flat-square)](https://goreportcard.com/report/github.com/containeroo/heartbeats)
